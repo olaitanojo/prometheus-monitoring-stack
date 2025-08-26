@@ -140,3 +140,7 @@ This project demonstrates:
 ---
 
 *This project showcases practical SRE skills including monitoring, alerting, observability, and incident response - core competencies for Site Reliability Engineer roles.*
+
+---
+
+**Created by [olaitanojo](https://github.com/olaitanojo)**
